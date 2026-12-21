@@ -23,7 +23,7 @@
     <meta name="description" content="" />
 
     <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="assets/img/icons/brands/Nabati.ico" />
+    <link rel="icon" type="image/x-icon" href="assets/img/icons/brands/nabati.ico" />
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -62,7 +62,7 @@
             <div class="card-body">
               <!-- Logo -->
               <div class="app-brand justify-content-center">
-                <img src="assets/img/icons/brands/Nabati.png" width="175">
+                <img src="assets/img/icons/brands/nabati.png" width="175">
               </div>
               <!-- /Logo -->
               <h4 class="mb-2">Buat akun baru</h4>

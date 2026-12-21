@@ -1,7 +1,7 @@
 <aside id="layout-menu" class="layout-menu menu-vertical menu bg-menu-theme text-popp">
           <div class="app-brand demo mb-3">
             <a href="../../../index.php" class="app-brand-link app-brand justify-content-start">
-              <img src="../../../assets/img/icons/brands/Nabati.png" width="100">
+              <img src="../../../assets/img/icons/brands/nabati.png" width="100">
             </a>
 
             <a href="javascript:void(0);" class="layout-menu-toggle menu-link text-large ms-auto d-block d-xl-none">
