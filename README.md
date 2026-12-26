@@ -6,7 +6,7 @@ Tech Stack: PHP Native, MySQL, Bootstrap, dll.
 
 Fitur Utama: (CRUD data, Login/Logout, Export Excel).
 
-Link Live Demo: (https://www.gilangdev.my.id/).
+Link Live Demo: https://cctv-findings.gilangdev.my.id/
 
 Screenshot: <img width="1902" height="945" alt="hc_dashboard" src="https://github.com/user-attachments/assets/dbd9e3ab-7fec-4e93-ae9b-26a68b7409f3" />
 <img width="1918" height="950" alt="hc_dashboard_login" src="https://github.com/user-attachments/assets/e6f451c5-8e84-4d8f-b556-c7102a373b24" />
